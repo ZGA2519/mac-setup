@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "fornix": {
+      "command": "uv",
+      "args": [
+        "run",
+        "--directory",
+        ".fornix",
+        "python",
+        "-m",
+        "context_store.server",
+        "mcp"
+      ]
+    }
+  }
+}
