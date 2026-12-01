@@ -230,7 +230,7 @@ npm "vercel"
 # cask "claude"
 # cask "discord"
 # cask "docker-desktop"
-# cask "gemini"
+# cask "google-gemini"           # Google Gemini (NOT "gemini", which is MacPaw's duplicate finder)
 # cask "godot"
 # cask "jump-desktop-connect"
 # cask "lm-studio"

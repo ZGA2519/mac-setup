@@ -17,7 +17,7 @@ Everything in `/Applications` on 2026-12-01 (macOS 27.0, arm64).
 | Docker | 4.84.0 | manual (cask `docker-desktop` available) |
 | FigCraft | 0.18.1 | ArtCraft (getartcraft.com) |
 | FilmCraft | 0.20.1 | ArtCraft (getartcraft.com) |
-| Gemini | 1.150.3.1601 | manual (cask `gemini` available) |
+| Gemini | 1.150.3.1601 | manual (cask `google-gemini` available) |
 | Ghostty | 1.4.0 | brew cask `ghostty` |
 | Godot | 4.7.2 | manual (cask `godot` available) |
 | Google Chrome | 157.0.8103.80 | brew cask `google-chrome` |

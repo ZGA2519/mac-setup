@@ -30,40 +30,8 @@ Secrets, credentials, personal data and machine paths have been removed.
 
 ## Restore on the fresh Mac
 
-```bash
-# 1. Command Line Tools + Homebrew
-xcode-select --install
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
-eval "$(/opt/homebrew/bin/brew shellenv)"
-
-# 2. Clone this repo
-git clone https://github.com/ZGA2519/mac-setup.git && cd mac-setup
-
-# 3. Everything brew can install (sign in to the App Store first for the mas apps)
-brew bundle --file=inventory/Brewfile
-
-# 4. Global packages
-npm i -g @lmaksym/agent-mem rea-agents vercel
-pipx install mlx-whisper
-uv tool install browser-use
-cargo install create-tauri-app tauri-cli@1.6.6
-curl -fsSL https://claude.ai/install.sh | bash        # Claude Code
-
-# 5. Configs + macOS preferences
-cp .zshrc ~/.zshrc && cp configs/zsh/.zprofile ~/
-mkdir -p ~/.config/git && cp configs/git/.gitconfig ~/ && cp configs/git/ignore ~/.config/git/
-cp -R configs/nvim ~/.config/
-bash inventory/macos-defaults.sh
-
-# 6. Services
-brew services start ollama
-brew services start postgresql@18
-
-# 7. Sign back in
-gh auth login; docker login; codex login; claude   # then re-add Claude plugins/skills
-```
-
-Then install the **manual** apps from [`applications.md`](applications.md): the ArtCraft apps (ArtCraft Launcher), Agency Agents, Bionic, CapsLockSwitcher, Horizon, Sill, Vorssaint. You can also uncomment their casks in the Brewfile for the ones brew has.
+Follow **[`../INSTALL.md`](../INSTALL.md)**, the step-by-step installation guide. It covers Homebrew, every app installed by hand (with a download link or brew command),
+global packages, config files, macOS settings, services and signing back in.
 
 The older `../setup.sh` is still here. It installs a smaller, work-only set of apps.
 
