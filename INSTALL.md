@@ -21,13 +21,26 @@ echo 'eval "$(/opt/homebrew/bin/brew shellenv)"' >> ~/.zprofile
 eval "$(/opt/homebrew/bin/brew shellenv)"
 ```
 
-## 2. Get this repo
+## 2. Get this repo (and your Claude Code data)
+
+Turn on iCloud Drive → **Desktop & Documents** and let it download first. iCloud brings `~/Desktop/mac-setup` back on its own.
 
 ```bash
-mkdir -p ~/Desktop && cd ~/Desktop
-git clone https://github.com/ZGA2519/mac-setup.git
-cd mac-setup
+if [ -d ~/Desktop/mac-setup/.git ]; then
+  cd ~/Desktop/mac-setup && git pull              # restored by iCloud: just update it
+else
+  mkdir -p ~/Desktop && git clone https://github.com/ZGA2519/mac-setup.git ~/Desktop/mac-setup
+  cd ~/Desktop/mac-setup
+fi
+
+# Claude Code data (skills, agents, memory, MCP servers): restore BEFORE the first `claude` run
+cd ~ && unzip -o ~/Library/Mobile\ Documents/com~apple~CloudDocs/Mac\ Reset\ Backup/claude-backup-2026-12-01.zip
+curl -fsSL https://claude.ai/install.sh | bash
+cd ~/Desktop/mac-setup && claude                  # then say: "restore my Mac" (see CLAUDE.md)
 ```
+
+> Use the **same macOS short username** as the old Mac. Claude Code stores project memory under folders named after
+> absolute paths (`~/.claude/projects/-Users-<name>-…`), so keeping the same username keeps the restored data working.
 
 ## 3. Everything Homebrew can install (one command)
 

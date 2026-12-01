@@ -3,6 +3,7 @@
 One script to reinstall my programs and configs on a fresh macOS (Apple Silicon) machine.
 
 > **Rebuilding this Mac?** Follow [`INSTALL.md`](INSTALL.md), the full step-by-step installation guide.
+> Opening Claude Code in this repo loads [`CLAUDE.md`](CLAUDE.md): what was backed up, where it is, and how Claude should restore it.
 >
 > **Full machine inventory:** see [`inventory/`](inventory/README.md). It lists every app, package, extension and config,
 > with a complete `Brewfile`, restore steps, and a **pre-reset backup checklist**. Sanitized config copies are in [`configs/`](configs).
