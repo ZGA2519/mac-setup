@@ -1,0 +1,158 @@
+{
+    "gitlens.ai.model": "gitkraken",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "files.autoSave": "afterDelay",
+    "workbench.editor.empty.hint": "hidden",
+    "explorer.confirmDelete": false,
+    "code-runner.runInTerminal": true,
+    "explorer.confirmDragAndDrop": false,
+    "tabnine.experimentalAutoImports": true,
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "redhat.telemetry.enabled": true,
+    "zig.zls.enabled": "on",
+    "[jsonc]": {
+        "editor.defaultFormatter": "vscode.json-language-features"
+    },
+    "explorer.confirmPasteNative": false,
+    "[javascript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "terminal.external.osxExec": "warp.app",
+    "files.exclude": {
+        "**/.git": false
+    },
+    "liveServer.settings.donotShowInfoMsg": true,
+    "[html]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "chat.editing.autoAcceptDelay": 1,
+    "git.autofetch": true,
+    "gitlens.ai.gitkraken.model": "gemini:gemini-2.0-flash",
+    "[typescript]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[typescriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[css]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "git.confirmSync": false,
+    "chat.agent.maxRequests": 100,
+    "terminal.integrated.profiles.osx": {
+        "bash": {
+            "path": "bash",
+            "args": [
+                "-l"
+            ],
+            "icon": "terminal-bash"
+        },
+        "zsh": {
+            "path": "/bin/zsh",
+            "args": [
+                "-l"
+            ]
+        },
+        "fish": {
+            "path": "fish",
+            "args": [
+                "-l"
+            ]
+        },
+        "tmux": {
+            "path": "tmux",
+            "icon": "terminal-tmux"
+        },
+        "pwsh": {
+            "path": "pwsh",
+            "icon": "terminal-powershell"
+        }
+    },
+    "terminal.integrated.defaultProfile.osx": "zsh",
+    "[json]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "hediet.vscode-drawio.resizeImages": null,
+    "editor.linkedEditing": true,
+    "terminal.integrated.allowedLinkSchemes": [
+        "file",
+        "http",
+        "https",
+        "mailto",
+        "vscode",
+        "vscode-insiders",
+        "docker-desktop"
+    ],
+    "workbench.startupEditor": "none",
+    "githubLocalActions.dockerDesktopPath": "/Applications/Docker.app",
+    "makefile.configureOnOpen": true,
+    "jupyter.askForKernelRestart": false,
+    "chat.viewSessions.orientation": "stacked",
+    "extensions.experimental.affinity": {
+        "asvetliakov.vscode-neovim": 1
+    },
+    "prisma.hidePrisma6Prompts": true,
+    "[c]": {
+        "editor.wordBasedSuggestions": "off",
+        "editor.semanticHighlighting.enabled": true,
+        "editor.stickyScroll.defaultModel": "foldingProviderModel",
+        "editor.suggest.insertMode": "replace"
+    },
+    "C_Cpp.default.cppStandard": "gnu++26",
+    "C_Cpp.default.cStandard": "gnu23",
+    "C_Cpp.clang_format_fallbackStyle": "{BasedOnStyle: Google, UseTab: Never, IndentWidth: 4, TabWidth: 4 }",
+    "claudeCode.preferredLocation": "sidebar",
+    "claudeCode.selectedModel": "default",
+    "chat.tips.enabled": false,
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "editor.minimap.enabled": false,
+    "svelte.enable-ts-plugin": true,
+    "git.ignoreRebaseWarning": true,
+    "excalidraw.theme": "light",
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "[xml]": {
+        "editor.defaultFormatter": "redhat.vscode-xml"
+    },
+    "git.enableSmartCommit": true,
+    "atlascode.rovodev.showEntitlementNotifications": false,
+    "atlascode.jira.enabled": true,
+    "atlascode.bitbucket.enabled": false,
+    "docker.extension.enableComposeLanguageServer": false,
+    "github.copilot.enable": {
+        "*": true,
+        "plaintext": false,
+        "markdown": false,
+        "scminput": false,
+        "dotenv": true
+    },
+    "terminal.integrated.mouseWheelScrollSensitivity": 3,
+    "claudeCode.environmentVariables": [],
+    "claudeCode.initialPermissionMode": "bypassPermissions",
+    "workbench.iconTheme": "material-icon-theme",
+    "workbench.browser.openLocalhostLinks": false,
+    "yaml.disableSchemaDetection": [
+        "**/.github/workflows/*.yml",
+        "**/.github/workflows/*.yaml",
+        "**/.gitea/workflows/*.yml",
+        "**/.gitea/workflows/*.yaml",
+        "**/.forgejo/workflows/*.yml",
+        "**/.forgejo/workflows/*.yaml"
+    ],
+    "workbench.editorAssociations": {
+        "*.copilotmd": "vscode.markdown.preview.editor",
+        "*.png": "imagePreview.previewEditor",
+        "*.md": "vscode.markdown.editor",
+        "*.jpg": "imagePreview.previewEditor"
+    },
+    "chat.titleBar.openInAgentsWindow.enabled": false,
+    "chat.mcp.gallery.enabled": true,
+    "workbench.experimental.modernUI": true,
+    "security.workspace.trust.untrustedFiles": "open",
+    "claudeCode.allowDangerouslySkipPermissions": true,
+    "claudeCode.hideOnboarding": true,
+    "claudeCode.focusView": false
+}

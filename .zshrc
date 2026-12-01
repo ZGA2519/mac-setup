@@ -97,17 +97,17 @@ alias reload="source ~/.zshrc"
 [[ -t 0 ]] && stty echo
 
 # Added by Antigravity IDE
-export PATH="/Users/phuripatk/.antigravity-ide/antigravity-ide/bin:$PATH"
+export PATH="$HOME/.antigravity-ide/antigravity-ide/bin:$PATH"
 
 # AsyncAPI CLI Autocomplete
 
-ASYNCAPI_AC_ZSH_SETUP_PATH=/Users/phuripatk/Library/Caches/@asyncapi/cli/autocomplete/zsh_setup && test -f $ASYNCAPI_AC_ZSH_SETUP_PATH && source $ASYNCAPI_AC_ZSH_SETUP_PATH; # asyncapi autocomplete setup
+ASYNCAPI_AC_ZSH_SETUP_PATH=$HOME/Library/Caches/@asyncapi/cli/autocomplete/zsh_setup && test -f $ASYNCAPI_AC_ZSH_SETUP_PATH && source $ASYNCAPI_AC_ZSH_SETUP_PATH; # asyncapi autocomplete setup
 
 
 
 
 # Added by Antigravity CLI installer
-export PATH="/Users/phuripatk/.local/bin:$PATH"
+export PATH="$HOME/.local/bin:$PATH"
 
 # global alias: cmd grp pattern -> cmd | grep pattern
 alias -g grp='| grep'
@@ -132,10 +132,18 @@ if command -v zoxide &> /dev/null; then
 fi
 
 # pnpm
-export PNPM_HOME="/Users/phuripatk/Library/pnpm"
+export PNPM_HOME="$HOME/Library/pnpm"
 case ":$PATH:" in
   *":$PNPM_HOME/bin:"*) ;;
   *) export PATH="$PNPM_HOME/bin:$PATH" ;;
 esac
 # pnpm end
 export PATH=/opt/homebrew/opt/openjdk@25/bin:$PATH
+
+# Added by LM Studio CLI (lms)
+export PATH="$PATH:$HOME/.lmstudio/bin"
+# End of LM Studio CLI section
+
+
+# Rust / Cargo
+export PATH="$HOME/.cargo/bin:$PATH"

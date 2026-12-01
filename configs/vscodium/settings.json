@@ -1,0 +1,47 @@
+{
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "workbench.activityBar.location": "hidden",
+    "window.commandCenter": false,
+    "workbench.browser.showInTitleBar": false,
+    "workbench.startupEditor": "none",
+    "security.workspace.trust.enabled": false,
+    "editor.minimap.enabled": false,
+    "files.autoSave": "afterDelay",
+    "claudeCode.preferredLocation": "sidebar",
+    "workbench.layoutControl.enabled": false,
+    "editor.lineNumbers": "off",
+    "editor.folding": false,
+    "editor.guides.indentation": false,
+    "python.terminal.activateEnvironment": false,
+    "python-envs.terminal.autoActivationType": "off",
+    "claudeCode.usePythonEnvironment": false,
+    // "claudeCode.claudeProcessWrapper": "~/.claude/bin/claude-nomods",
+    "claudeCode.attachOpenFile": false,
+    "workbench.iconTheme": "material-icon-theme",
+    "editor.fontSize": 14,
+    "chat.fontSize": 14,
+    "terminal.integrated.fontSize": 14,
+    "custom-ui-style.stylesheet": {
+        ".explorer-folders-view": { "zoom": "1.05" }
+    },
+    "[markdown]": {
+        "editor.wordWrap": "on"
+    },
+    "workbench.editor.wrapTabs": true,
+    "workbench.editorAssociations": {
+        "*.md": "vscode.markdown.editor",
+        "*.markdown": "ipreview.live"
+    },
+    "editor.smoothScrolling": true,
+    "workbench.list.smoothScrolling": true,
+    "terminal.integrated.smoothScrolling": true,
+    "editor.cursorSmoothCaretAnimation": "on",
+    "editor.cursorBlinking": "smooth",
+    "workbench.editor.enablePreview": true,
+    "workbench.list.openMode": "singleClick",
+    "workbench.editor.enablePreviewFromQuickOpen": true,
+    "workbench.editor.enablePreviewFromCodeNavigation": true,
+    "files.exclude": {
+        "**/.git": false
+    }
+}

@@ -1,0 +1,12 @@
+# [user] name/email intentionally omitted — setup.sh asks for them.
+[lfs "customtransfer.xet"]
+	path = git-xet
+	args = transfer
+	concurrent = true
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
+[alias]
+	ss = "!f() { git stash push && git switch \"$1\" && git stash pop; }; f"

@@ -1,0 +1,36 @@
+{
+  "model": "opus",
+  "enabledPlugins": {
+    "brag@brag": true,
+    "status-panel@claude-status-panel": true,
+    "progress-band@claude-status-panel": true,
+    "superpowers@claude-plugins-official": true
+  },
+  "extraKnownMarketplaces": {
+    "brag": {
+      "source": {
+        "source": "git",
+        "url": "https://github.com/latent-spaces/brag.git"
+      }
+    },
+    "claude-status-panel": {
+      "source": {
+        "source": "github",
+        "repo": "ZGA2519/claude-status-panel"
+      }
+    }
+  },
+  "effortLevel": "xhigh",
+  "modelSettings": {
+    "claude-opus-5-5": {
+      "effortLevel": "xhigh"
+    }
+  },
+  "tui": "fullscreen",
+  "skipDangerousModePermissionPrompt": true,
+  "skipWorkflowUsageWarning": true,
+  "theme": "dark",
+  "remoteControlAtStartup": true,
+  "inputNeededNotifEnabled": true,
+  "agentPushNotifEnabled": true
+}

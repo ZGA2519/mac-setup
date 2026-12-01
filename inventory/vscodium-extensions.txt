@@ -1,0 +1,8 @@
+anthropic.claude-code
+catppuccin.catppuccin-vsc
+ms-python.debugpy
+ms-python.python
+ms-python.vscode-python-envs
+pkief.material-icon-theme
+subframe7536.custom-ui-style
+vscodevim.vim

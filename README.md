@@ -2,6 +2,9 @@
 
 One script to reinstall my programs and configs on a fresh macOS (Apple Silicon) machine.
 
+> **Full machine inventory:** see [`inventory/`](inventory/README.md). It lists every app, package, extension and config,
+> with a complete `Brewfile`, restore steps, and a **pre-reset backup checklist**. Sanitized config copies are in [`configs/`](configs).
+
 ## Usage
 
 ```bash
